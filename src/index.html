@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline</title>
+</head>
+<body>
+  <div class="container">
+    <div class="timeline" id="timeline"></div>
+
+    <div class="controls-wrapper">
+      <form class="input-form" id="post-form">
+        <input
+          type="text"
+          id="post-input"
+          placeholder="Напишите что-нибудь и нажмите Enter..."
+          autocomplete="off"
+        >
+      </form>
+    </div>
+  </div>
+
+  <!-- Модальное окно для ручного ввода координат -->
+  <div class="modal-backdrop hidden" id="coords-modal">
+    <div class="modal">
+      <h3>Что-то пошло не так</h3>
+      <p>
+        К сожалению, нам не удалось определить ваше местоположение, пожалуйста,
+        дайте разрешение на использование геолокации, либо введите координаты вручную.
+      </p>
+      <p>Широта и долгота через запятую:</p>
+      <form id="coords-form">
+        <input type="text" id="coords-input" placeholder="Например: 51.50851, -0.12572">
+        <div class="error-text hidden" id="coords-error">Неверный формат координат</div>
+        <div class="modal-actions">
+          <button type="button" id="coords-cancel">Отмена</button>
+          <button type="submit" id="coords-submit">ОК</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
